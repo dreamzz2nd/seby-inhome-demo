@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seby inHome Sharia Cirebon — Penginapan Syariah Nyaman &amp; Strategis</title>
+  <meta name="description" content="Demo website booking langsung Seby inHome Sharia Cirebon, kawasan Kejaksan, Kota Cirebon. Pesan kamar syariah langsung tanpa potongan komisi OTA." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="demo-bar" id="demoBar">
+    <span><strong>Konsep Demo Website</strong> untuk Seby inHome Sharia Cirebon — Foto, tipe kamar &amp; tarif bersifat ilustrasi.</span>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <a href="#beranda" class="crest-brand" aria-label="Seby inHome Sharia Cirebon">
+      <span class="crest-wordmark">SEBY INHOME</span>
+      <span class="crest-sub">SHARIA CIREBON</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda" aria-label="Sorotan Seby inHome Sharia">
+      <div class="hero-slides" id="heroSlides">
+        <div class="hero-slide is-active" style="background-image: url('assets/hero.jpg');" data-caption="SEBY INHOME SHARIA" data-title="Tenang, Bersih &amp; Nyaman"></div>
+        <div class="hero-slide" style="background-image: url('assets/room-deluxe.jpg');" data-caption="KEJAKSAN • DEKAT ALUN-ALUN" data-title="Penginapan Syariah Pilihan"></div>
+        <div class="hero-slide" style="background-image: url('assets/cafe-courtyard.jpg');" data-caption="DIRECT BOOKING • NO OTA FEE" data-title="Hangat Seperti di Rumah"></div>
+      </div>
+
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <button type="button" class="hero-arrow prev" id="heroPrev" aria-label="Slide sebelumnya"><span></span></button>
+      <button type="button" class="hero-arrow next" id="heroNext" aria-label="Slide berikutnya"><span></span></button>
+
+      <div class="hero-center">
+        <h1 class="hero-title" id="heroTitle">Tenang, Bersih<br />&amp; Nyaman</h1>
+      </div>
+
+      <div class="hero-bottom">
+        <div class="scroll-dots" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        <p class="hero-meta">
+          <strong id="heroCounter">1 / 3</strong>
+          <span class="sep"></span>
+          <span id="heroCaption">SEBY INHOME SHARIA</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="mosaic-grid" id="kamar" aria-label="Pilihan Kamar Seby inHome Sharia">
+      <article class="mosaic-tile select-room" data-room="Standard Syariah" data-price="175000" tabindex="0" role="button">
+        <div class="tile-bg" style="background-image: url('assets/room-deluxe.jpg'); background-position: 30% center;"></div>
+        <div class="tile-scrim"></div>
+        <div class="tile-inner">
+          <div class="tile-head">
+            <div class="tile-title-group"><span class="tile-kicker">SHARIA</span><h2>STANDARD</h2></div>
+            <p class="tile-subtitle">Bersih &amp; Ramah<br />di Kantong</p>
+          </div>
+          <div class="tile-foot">
+            <p class="tile-desc">Kamar nyaman ber-AC untuk perjalanan dinas maupun wisata hemat di tengah Kota Cirebon. Ilustrasi mulai Rp 175.000/malam.</p>
+            <span class="tile-circle-btn" aria-hidden="true"><svg viewBox="0 0 12 12" fill="currentColor"><path d="M4 2.5L8.5 6L4 9.5V2.5Z"/></svg></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="mosaic-tile select-room" data-room="Deluxe Syariah" data-price="225000" tabindex="0" role="button">
+        <div class="tile-bg" style="background-image: url('assets/hero.jpg'); background-position: 60% center;"></div>
+        <div class="tile-scrim"></div>
+        <div class="tile-inner">
+          <div class="tile-head">
+            <div class="tile-title-group"><span class="tile-kicker">SHARIA</span><h2>DELUXE</h2></div>
+            <p class="tile-subtitle">Lebih Lega<br />untuk Istirahat</p>
+          </div>
+          <div class="tile-foot">
+            <p class="tile-desc">Pilihan favorit pasangan resmi maupun tamu bisnis dengan suasana tenang &amp; rapi. Ilustrasi mulai Rp 225.000/malam.</p>
+            <span class="tile-circle-btn" aria-hidden="true"><svg viewBox="0 0 12 12" fill="currentColor"><path d="M4 2.5L8.5 6L4 9.5V2.5Z"/></svg></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="mosaic-tile select-room" data-room="Family Syariah" data-price="325000" tabindex="0" role="button">
+        <div class="tile-bg" style="background-image: url('assets/room-deluxe.jpg'); background-position: 75% 70%;"></div>
+        <div class="tile-scrim"></div>
+        <div class="tile-inner">
+          <div class="tile-head">
+            <div class="tile-title-group"><span class="tile-kicker">SHARIA</span><h2>FAMILY</h2></div>
+            <p class="tile-subtitle">Nyaman untuk<br />Keluarga</p>
+          </div>
+          <div class="tile-foot">
+            <p class="tile-desc">Cocok untuk keluarga kecil yang berlibur ke Cirebon dekat kawasan Kejaksan &amp; Alun-Alun. Ilustrasi mulai Rp 325.000/malam.</p>
+            <span class="tile-circle-btn" aria-hidden="true"><svg viewBox="0 0 12 12" fill="currentColor"><path d="M4 2.5L8.5 6L4 9.5V2.5Z"/></svg></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="mosaic-tile scroll-to-section" data-target="reservasi" tabindex="0" role="button">
+        <div class="tile-bg" style="background-image: url('assets/cafe-courtyard.jpg'); background-position: center;"></div>
+        <div class="tile-scrim"></div>
+        <div class="tile-inner">
+          <div class="tile-head">
+            <div class="tile-title-group"><span class="tile-kicker">FACILITIES</span><h2>ROOFTOP</h2></div>
+            <p class="tile-subtitle">Teras Santai<br />&amp; Lokasi Pusat Kota</p>
+          </div>
+          <div class="tile-foot">
+            <p class="tile-desc">Area santai rooftop/teras untuk menikmati udara sore Cirebon. Pesan langsung bebas potongan biaya aplikasi OTA.</p>
+            <span class="tile-circle-btn" aria-hidden="true"><svg viewBox="0 0 12 12" fill="currentColor"><path d="M4 2.5L8.5 6L4 9.5V2.5Z"/></svg></span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="philosophy" id="suasana" aria-label="Tentang Seby inHome Sharia">
+      <figure class="float-img f-top-left" data-speed="0.06"><img src="assets/hero.jpg" alt="Suasana Seby inHome Sharia" loading="lazy" /></figure>
+      <figure class="float-img f-top-right" data-speed="-0.05"><img src="assets/cafe-courtyard.jpg" alt="Teras santai" loading="lazy" /></figure>
+      <figure class="float-img f-mid-left" data-speed="0.04"><img src="assets/room-deluxe.jpg" alt="Kamar rapi bersih" loading="lazy" /></figure>
+      <figure class="float-img f-mid-right" data-speed="-0.06"><img src="assets/hero.jpg" alt="Cahaya hangat" loading="lazy" style="object-position: 80% 70%;" /></figure>
+      <figure class="float-img f-bot-left" data-speed="0.05"><img src="assets/cafe-courtyard.jpg" alt="Sudut tenang" loading="lazy" style="object-position: left bottom;" /></figure>
+      <figure class="float-img f-bot-right" data-speed="-0.04"><img src="assets/room-deluxe.jpg" alt="Kenyamanan istirahat" loading="lazy" style="object-position: right top;" /></figure>
+
+      <div class="philosophy-content">
+        <span class="dot-mark" aria-hidden="true"></span>
+        <p>Mengusung konsep penginapan syariah yang tenang, bersih, dan strategis,<br />Seby inHome Sharia Cirebon berada tepat di jantung kawasan Kejaksan.</p>
+        <p>Dekat dengan Alun-Alun, stasiun, dan pusat kuliner Cirebon,<br />lengkap dengan area rooftop/teras santai serta harga yang ramah di kantong.</p>
+        <p>Pesan langsung melalui website resmi untuk kemudahan reservasi<br />tanpa potongan komisi aplikasi pihak ketiga.</p>
+        <div class="dot-row" aria-hidden="true"><span></span><span></span></div>
+      </div>
+    </section>
+
+    <section class="booking-section" id="reservasi">
+      <div class="container">
+        <div class="section-head center">
+          <span class="kicker">Direct Reservation</span>
+          <h2>Pesan Langsung Tanpa Komisi</h2>
+          <p>Isi rencana menginap Anda. Ringkasan otomatis akan siap dikirim ke WhatsApp resmi pengelola Seby inHome Sharia.</p>
+        </div>
+
+        <div class="booking-shell">
+          <div class="booking-summary">
+            <span class="summary-kicker">Ringkasan Estimasi</span>
+            <div class="summary-row"><span>Tipe Kamar</span><strong id="sumRoom">Deluxe Syariah</strong></div>
+            <div class="summary-row"><span>Durasi Menginap</span><strong id="sumNights">1 malam</strong></div>
+            <div class="summary-row"><span>Jumlah Kamar</span><strong id="sumRooms">1 kamar</strong></div>
+            <div class="summary-divider"></div>
+            <div class="summary-row total"><span>Estimasi Total</span><strong id="sumTotal">Rp 225.000</strong></div>
+            <p class="saving-hint" id="sumSaving">Estimasi hemat ±Rp 39.706 dibanding tarif OTA (ilustrasi 15%)</p>
+            <p class="demo-disclaimer">*Foto, tarif &amp; nomor WA pada demo bersifat ilustrasi dan siap disesuaikan dengan data asli Seby inHome Sharia.</p>
+          </div>
+
+          <form class="booking-form" id="bookingForm">
+            <div class="form-row">
+              <label>Tipe Kamar
+                <select id="roomSelect" name="room">
+                  <option value="Standard Syariah" data-price="175000">Standard Syariah — Rp 175.000/malam</option>
+                  <option value="Deluxe Syariah" data-price="225000" selected>Deluxe Syariah — Rp 225.000/malam</option>
+                  <option value="Family Syariah" data-price="325000">Family Syariah — Rp 325.000/malam</option>
+                </select>
+              </label>
+            </div>
+            <div class="form-row two">
+              <label>Check-in <input type="date" id="checkIn" name="checkIn" required /></label>
+              <label>Check-out <input type="date" id="checkOut" name="checkOut" required /></label>
+            </div>
+            <div class="form-row two">
+              <label>Jumlah Kamar <input type="number" id="roomCount" name="roomCount" min="1" max="10" value="1" required /></label>
+              <label>Jumlah Tamu <input type="number" id="guestCount" name="guestCount" min="1" max="20" value="2" required /></label>
+            </div>
+            <div class="form-row">
+              <label>Nama Lengkap <input type="text" id="guestName" name="guestName" placeholder="Contoh: Ahmad Fauzi" required /></label>
+            </div>
+            <div class="form-row">
+              <label>Catatan Tambahan (Opsional) <textarea id="notes" name="notes" rows="2" placeholder="Contoh: Check-in malam, mohon info parkir..."></textarea></label>
+            </div>
+            <button type="submit" class="btn-luxury">Kirim Reservasi ke WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="location-section" id="lokasi">
+      <div class="container location-grid">
+        <div class="location-info">
+          <span class="kicker">Location &amp; Rules</span>
+          <h2>Kejaksan, Kota Cirebon</h2>
+          <p class="addr">Jl. Bima Gang Remaja No. 14, Kejaksan, Kota Cirebon, Jawa Barat 45123 — dekat Alun-Alun, stasiun, dan pusat kuliner. Berlaku ketentuan menginap syariah.</p>
+          <div class="contact-links">
+            <a href="https://wa.me/6282258110573" target="_blank" rel="noopener">
+              <small>WhatsApp / Reservasi</small>
+              <strong>0822-5811-0573</strong>
+            </a>
+          </div>
+          <a href="https://maps.google.com/?q=Seby+inHome+Sharia+Cirebon" target="_blank" rel="noopener" class="btn-outline-lux">Buka di Google Maps</a>
+        </div>
+        <div class="map-wrap">
+          <iframe title="Peta Seby inHome Sharia Cirebon" src="https://www.google.com/maps?q=Kejaksan,+Kota+Cirebon&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-crest">
+      <span class="crest-wordmark">SEBY INHOME</span>
+      <span class="crest-sub">SHARIA CIREBON</span>
+    </div>
+    <nav class="footer-nav" aria-label="Navigasi footer">
+      <a href="#beranda">Beranda</a>
+      <a href="#kamar">Kamar</a>
+      <a href="#suasana">Suasana</a>
+      <a href="#reservasi">Reservasi</a>
+      <a href="#lokasi">Lokasi</a>
+    </nav>
+    <p class="footer-copy">&copy; 2026 Seby inHome Sharia Cirebon</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
